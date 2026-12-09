@@ -78,3 +78,14 @@ Contributions, suggestions, and improvements are welcome. Feel free to open an i
 ## License
 
 Please refer to the repository owner for licensing information.
+## Project Structure
+
+```text
+CERTIFICATE-DISTRIBUTOR/
+├── components/
+├── services/
+├── App.tsx
+├── index.tsx
+├── types.ts
+├── package.json
+└── README.md
